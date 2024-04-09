@@ -1,3 +1,5 @@
+Check if these values have changed wrt the task definition. Please try to keep them up-to-date.
+
 ```env
 PORT="5001"
 TILE_DIRECTORY="elevation-server-data"
@@ -6,4 +8,5 @@ KEEP_ALIVE_TIMEOUT="65000"
 MAX_POST_SIZE="500000"
 AWS_REGION="us-east-1"
 AWS_ELEVATION_BUCKET="com.gaiagps.dem"
+LRU_MAX_SIZE="500000000"
 ```
